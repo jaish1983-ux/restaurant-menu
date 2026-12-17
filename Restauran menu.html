@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: lightyellow;
+      padding: 65px 30px 30px 30px;
+      min-height: 1800px;
+    }
+    h1, h2 {
+      color: darkorange;
+    }
+    .top-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background-color: darkorange;
+      color: white;
+      padding: 14px 20px;
+    }
+    .list-item {
+      background-color: white;
+      border: 2px solid darkorange;
+      padding: 10px 20px;
+      margin: 5px 0;
+    }
+    .special-note {
+      position: relative;
+      left: 30px;
+      background-color: gold;
+      padding: 10px 20px;
+    }
+    .pet-card {
+      position: relative;
+      background-color: white;
+      border: 3px solid darkorange;
+      padding: 15px 25px;
+    }
+    .badge {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background-color: forestgreen;
+      color: white;
+      padding: 4px 8px;
+    }
+    .section-label {
+      position: sticky;
+      top: 55px;
+      background-color: darkorange;
+      color: white;
+      padding: 10px 20px;
+      margin: 15px 0 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">Spice Route Kitchen - House Specials - Open Daily</div>
+  <div class="list-item">Cuisine : South Indian &amp; Fusion</div>
+  <div class="list-item">Service : Dine-in &amp; Takeaway</div>
+
+  <h2>Relative</h2>
+  <p>This note shifts right from its normal spot</p>
+  <div class="special-note">Chef's Pick of the Month</div>
+
+  <h2>Absolute</h2>
+  <p>The badge is pinned to the corner of the card :-D</p>
+  <div class="pet-card">
+    <p>Ghee Roast Dosa - Crisp Lentil Crepe - ₹180</p>
+    <div class="badge">Order Confirmed &#128523;</div>
+  </div>
+
+  <h2>Sticky</h2>
+  <p>Scroll down to explore more dishes</p>
+
+  <div class="section-label">Starters &amp; Tiffins</div>
+  <div class="list-item">Masala Dosa - ₹140</div>
+  <div class="list-item">Medhu Vada (2 pcs) - ₹110</div>
+  <div class="list-item">Paneer 65 - ₹260</div>
+  <div class="list-item">Gobi Manchurian - ₹220</div>
+
+  <div class="section-label">Mains &amp; Rice</div>
+  <div class="list-item">Chettinad Chicken Curry - ₹340</div>
+  <div class="list-item">Paneer Butter Masala - ₹310</div>
+  <div class="list-item">Mushroom Biryani - ₹290</div>
+  <div class="list-item">Curd Rice Tadka - ₹160</div>
+</body>
+</html>
